@@ -12,7 +12,7 @@ def encrypt_caesar(plaintext, k):
 
 # Test
 P = "Ta Loc Duyen"
-k = 39  
+k = 29  
 C = encrypt_caesar(P, k)
 print("Plaintext:", P)
 print("Ciphertext:", C)
